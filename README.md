@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Maryland
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Maryland, United States, which global-law reads at `united-states/maryland-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Maryland, United States, which global-law reads at `united-states/maryland/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Maryland in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 10,107 decisions from 1967-02-02 to the end of the source (Md. App., A.3d).
